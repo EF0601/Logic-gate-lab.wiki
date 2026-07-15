@@ -64,6 +64,7 @@ If no error occured, the import was a success! You should be able to find your b
 As of `v1.0.0`, you can only create new blocks and logic for the blocks. You cannot modify the top menu bar (yet).
 
 ## Reference
-| name | description                                |
-|------|--------------------------------------------|
-| gate | the parent of the inouts (the gate itself) |
+| name         | description                                                                          |
+|--------------|--------------------------------------------------------------------------------------|
+| gate         | the parent of the inouts (the gate itself)                                           |
+| displayAlert | (func) displays an alert. Usage: `displayAlert(allow-input?, header-text, body-text)`|
